@@ -1,0 +1,26 @@
+# ShallowApps
+
+Small, thoughtful apps for Apple devices — from a solo developer in Singapore.
+
+🌐 **[shallowapps.com](https://shallowapps.com)** &nbsp;·&nbsp; ✉️ contact@shallowapps.com
+
+## Apps
+
+### 📺 [ShallowTV](https://shallowtv.com)
+A modern, native IPTV and M3U playlist player for every Apple device — macOS, iOS, iPadOS, tvOS, and visionOS.
+
+### 🎛 [Streamline](https://shallowapps.com/streamline)
+An IPTV/M3U playlist editor for Mac and iPhone. Bulk edit, organize, and clean up playlists with ease.
+
+### [Lumuna](https://lumuna.app/)
+A playful virtual makeup mirror for iPhone. Coming soon on the App Store.
+
+---
+
+This repository contains the source for the marketing site at [shallowapps.com](https://shallowapps.com) — static HTML/CSS/JS, hosted on GitHub Pages.
+
+## Product redirects and search indexing
+
+`shallowtv.html` redirects to `https://shallowtv.com/`; `lumuna.html` redirects to `https://lumuna.app/`. Both use an immediate HTML refresh, JavaScript navigation, a canonical link to the destination, and a clickable fallback. These are static redirect pages, not server HTTP 301 responses. The Lumuna JavaScript redirect preserves query strings and section hashes.
+
+The ShallowApps sitemap lists the canonical homepage and Streamline page only; redirect pages are excluded. Lumuna has its own sitemap at `https://lumuna.app/sitemap.xml`, declared in its robots.txt. Homepage product links and app-list structured data point directly to canonical destinations. Deploy both repositories to publish these changes.
