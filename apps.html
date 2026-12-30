@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>More apps by Shallow Apps</title>
+  <link rel="icon" href="assets/wave.svg">
+  <style>
+    * { box-sizing:border-box }
+    :root { --bg:#fff; --ink:#181a21; --muted:#606574; --line:#e7e9ee; --blue:#175ad2; --chip:#edf4ff }
+    @media (prefers-color-scheme:dark) {
+      :root { --bg:#111216; --ink:#f7f8fc; --muted:#b1b5c1; --line:#303239; --blue:#92c5ff; --chip:#202f49 }
+    }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.4 -apple-system,BlinkMacSystemFont,Arial,sans-serif;
+      padding:max(22px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left)) }
+    main { max-width:680px; margin:0 auto }
+    header { display:flex; align-items:center; gap:8px; font-size:19px; font-weight:700; letter-spacing:-.045em }
+    h1 { margin:26px 0 4px; font-size:clamp(28px,5vw,38px); line-height:1.12; letter-spacing:-.055em }
+    h2 { margin:26px 0 0; font-size:15px; color:var(--muted); font-weight:600 }
+    a { color:inherit; text-decoration:none; border-radius:12px; display:grid; align-items:center; gap:16px; grid-template-columns:76px minmax(0,1fr) auto; padding:20px 0 }
+    a+a { border-top:1px solid var(--line); border-radius:0 }
+    a:focus-visible { outline:3px solid var(--blue); outline-offset:3px }
+    .icon { width:100%; filter:drop-shadow(0 5px 5px #0002) }
+    #shallowtv .icon { transform:scale(1.29) }
+    strong { display:block; font-size:21px; letter-spacing:-.04em }
+    small, .detail { display:block; color:var(--muted); font-size:14px; margin-top:3px }
+    .action { font-size:14px; font-weight:600; text-align:center; padding:10px 16px; background:var(--chip); color:var(--blue); border-radius:30px }
+    a:hover .action { background:var(--blue); color:var(--bg) }
+    .qr,.url { display:none }
+    [hidden] { display:none!important }
+    @media(max-width:520px) {
+      a { grid-template-columns:54px minmax(0,1fr) auto; gap:11px; padding:18px 0 }
+      .action { padding:9px 12px; font-size:13px }
+      strong { font-size:18px }
+      .detail,small { font-size:13px }
+    }
+    @media(max-width:375px) {
+      a { grid-template-columns:48px 1fr }
+      .action { grid-column:2; justify-self:start }
+    }
+    .tv main { max-width:1380px }
+    .tv header { font-size:24px }
+    .tv h1 { font-size:clamp(32px,3.4vw,58px) }
+    .tv h2 { font-size:clamp(18px,1.6vw,28px); margin-top:12px }
+    .tv .action { display:none }
+    .tv .url { display:block; margin-top:5px; color:var(--blue); font-weight:600 }
+    .tv .qr { display:block; width:100%; border-radius:8px }
+    .tv strong { font-size:clamp(22px,2vw,38px) }
+    .tv small,.tv .detail,.tv .url { font-size:clamp(16px,1.35vw,26px); overflow-wrap:anywhere }
+    .tv a { grid-template-columns:clamp(64px,7vw,128px) minmax(0,1fr) clamp(120px,16vh,220px); gap:3vw; padding:1.6vh 0 }
+    @media(max-width:540px) {
+      .tv a { grid-template-columns:1fr 112px }
+      .tv .icon { display:none }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header><img src="assets/wave.svg" width="34" height="34" alt="">ShallowApps</header>
+    <h1>Apps by Shallow Apps</h1>
+    <div id="available">
+      <h2>Available now</h2>
+      <a id="shallowtv" data-platforms="macos ios ipados tvos visionos" href="https://apps.apple.com/app/id6757123182">
+        <img class="icon" src="images/shallowtv-icon-web.webp" alt="">
+        <span><strong>ShallowTV</strong><span class="detail">Watch live TV from your own M3U playlists.</span>
+          <small>Mac, iPhone, iPad, Apple TV and Vision Pro</small><span class="url">shallowtv.com</span></span>
+        <span class="action">App Store ↗</span><img class="qr" data-src="apps/shallowtv.png" alt="Scan to open ShallowTV in the App Store">
+      </a>
+      <a id="streamline" data-platforms="macos" href="https://apps.apple.com/app/id6760606054">
+        <img class="icon" src="images/streamline-icon-web.webp" alt="">
+        <span><strong>Streamline</strong><span class="detail">Edit and organize M3U playlists in bulk.</span>
+          <small>Mac only</small><span class="url">shallowapps.com/streamline/</span></span>
+        <span class="action">App Store ↗</span><img class="qr" data-src="apps/streamline.png" alt="Scan to explore Streamline for Mac">
+      </a>
+      <a id="lumuna" data-platforms="ios" href="https://apps.apple.com/app/id6827463700">
+        <img class="icon" src="images/lumuna-icon.png" alt="">
+        <span><strong>Lumuna</strong><span class="detail">Try makeup shades in a live mirror.</span>
+          <small>iPhone only</small><span class="url">lumuna.app</span></span>
+        <span class="action">App Store ↗</span><img class="qr" data-src="apps/lumuna.png" alt="Scan to open Lumuna in the App Store">
+      </a>
+    </div>
+    <div id="other" hidden><h2>For your other devices</h2></div>
+  </main>
+  <script>
+    const query = new URLSearchParams(location.search);
+    const labels = { macos:"Mac", ios:"iPhone", ipados:"iPad", tvos:"Apple TV", visionos:"Apple Vision Pro" };
+    function detect() {
+      const ua = navigator.userAgent;
+      if (/AppleTV|tvOS/i.test(ua)) return "tvos";
+      if (/VisionOS/i.test(ua)) return "visionos";
+      if (/iPad/.test(ua) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1)) return "ipados";
+      if (/iPhone|iPod/.test(ua)) return "ios";
+      if (/Macintosh|Mac OS X/.test(ua)) return "macos";
+      return "";
+    }
+    const override = (query.get("platform") || "").toLowerCase();
+    const platform = Object.prototype.hasOwnProperty.call(labels, override) ? override : detect();
+    const source = (query.get("from") || "").toLowerCase();
+    const tv = platform === "tvos";
+    const available = document.querySelector("#available");
+    const other = document.querySelector("#other");
+    const apps = [...document.querySelectorAll("a[data-platforms]")];
+    document.body.classList.toggle("tv", tv);
+    if (apps.some(app => app.id === source)) document.querySelector("h1").textContent = "More apps by Shallow Apps";
+    if (tv) document.querySelector("h1").textContent = "Scan with your phone to explore";
+    if (platform) available.querySelector("h2").textContent = "Available for " + labels[platform];
+    for (const app of apps) {
+      if (app.id === source) { app.remove(); continue; }
+      if (tv) {
+        const qr = app.querySelector(".qr");
+        qr.src = qr.dataset.src;
+      }
+      if (platform && app.parentElement === available && !app.dataset.platforms.split(" ").includes(platform)) {
+        other.append(app);
+        if (app.id === "streamline") app.href = "https://shallowapps.com/streamline/";
+        app.querySelector(".action").textContent = "View ↗";
+      }
+    }
+    for (const group of document.querySelectorAll("main > div")) group.hidden = !group.querySelector("a");
+  </script>
+</body>
+</html>
