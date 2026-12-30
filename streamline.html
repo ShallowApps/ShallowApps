@@ -13,7 +13,7 @@
     gtag('config', 'G-NCJ209VWXH');
   </script>
   <title>Streamline — IPTV &amp; M3U Playlist Editor for Mac</title>
-  <meta name="description" content="Streamline is a native Mac app for managing IPTV playlists. Import, edit, and serve M3U and M3U8 files with smart refresh, conflict resolution, bulk editing, and a built-in local server. iPhone coming soon." />
+  <meta name="description" content="Edit M3U and M3U8 playlists on Mac with Streamline. Organize IPTV channels in bulk, review refresh conflicts and serve playlists on your local network." />
   <meta name="keywords" content="IPTV, M3U, M3U8, playlist editor, playlist manager, Xtream Codes, IPTV player, M3U editor, EPG, stream manager, macOS IPTV, local IPTV server" />
   <meta name="author" content="ShallowApps" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -29,12 +29,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ShallowApps" />
   <meta property="og:title" content="Streamline — IPTV &amp; M3U Playlist Editor for Mac" />
-  <meta property="og:description" content="Import, edit, and serve M3U playlists with a native Mac app built for power users. iPhone coming soon." />
+  <meta property="og:description" content="Organize IPTV channels, edit groups in bulk and export M3U playlists on your Mac." />
   <meta property="og:url" content="https://shallowapps.com/streamline" />
-  <meta property="og:image" content="https://shallowapps.com/images/streamline-icon.png" />
-  <meta property="og:image:width" content="1024" />
-  <meta property="og:image:height" content="1024" />
-  <meta property="og:image:alt" content="Streamline app icon" />
+  <meta property="og:image" content="https://shallowapps.com/images/streamline-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Streamline, an IPTV and M3U playlist editor for Mac" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Twitter / X -->
@@ -42,15 +42,15 @@
   <meta name="twitter:site" content="@ShallowApps" />
   <meta name="twitter:creator" content="@ShallowApps" />
   <meta name="twitter:title" content="Streamline — IPTV &amp; M3U Playlist Editor for Mac" />
-  <meta name="twitter:description" content="Import, edit, and serve M3U playlists with a native Mac app built for power users. iPhone coming soon." />
-  <meta name="twitter:image" content="https://shallowapps.com/images/streamline-icon.png" />
+  <meta name="twitter:description" content="Organize IPTV channels, edit groups in bulk and export M3U playlists on your Mac." />
+  <meta name="twitter:image" content="https://shallowapps.com/images/streamline-share.jpg" />
 
   <!-- Apple smart banner -->
   <meta name="apple-itunes-app" content="app-id=6760606054" />
   <meta name="theme-color" content="#080C14" />
 
   <!-- Structured data -->
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Streamline","operatingSystem":"macOS","applicationCategory":"MultimediaApplication","description":"A native Mac app for importing, editing, and serving IPTV / M3U playlists. iPhone coming soon.","url":"https://shallowapps.com/streamline","image":"https://shallowapps.com/images/streamline-icon.png","publisher":{"@type":"Organization","@id":"https://shallowapps.com/#organization","name":"ShallowApps","url":"https://shallowapps.com/"},"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","name":"Streamline (Free)"}],"@id":"https://shallowapps.com/streamline#app"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Streamline","operatingSystem":"macOS","installUrl":"https://apps.apple.com/us/app/streamline-iptv-m3u-editor/id6760606054","featureList":["Bulk channel editing","M3U and M3U8 export","Playlist refresh conflict review","Local HTTP server"],"applicationCategory":"MultimediaApplication","description":"A native Mac app for importing, editing, and serving IPTV / M3U playlists.","url":"https://shallowapps.com/streamline","image":"https://shallowapps.com/images/streamline-icon.png","publisher":{"@type":"Organization","@id":"https://shallowapps.com/#organization","name":"ShallowApps","url":"https://shallowapps.com/"},"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","name":"Streamline (Free)"}],"@id":"https://shallowapps.com/streamline#app"}</script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -725,6 +725,8 @@
 
     /* ── Footer ────────────────────────────────────────────────────── */
     footer {
+      flex-wrap: wrap;
+      gap: 1rem;
       background: var(--bg-dark);
       border-top: 1px solid rgba(255,255,255,0.04);
       padding: 1.75rem 2rem;
@@ -815,7 +817,8 @@
     }
 
   </style>
-  <meta name="twitter:image:alt" content="Streamline app icon" />
+  <meta name="twitter:image:alt" content="Streamline, an IPTV and M3U playlist editor for Mac" />
+  <noscript><style>.fade-up { opacity:1; transform:none }</style></noscript>
 </head>
 <body>
 
@@ -824,15 +827,15 @@
     <div class="nav-left">
       <div class="nav-products">
         <button class="nav-products-trigger" id="products-trigger" aria-controls="products-dropdown" aria-expanded="false">
-          <img src="images/streamline-icon.png" alt="" class="nav-trigger-icon" />
+          <img src="images/streamline-icon-web.webp" alt="" class="nav-trigger-icon" />
           <span class="nav-trigger-name">Stream<span>line</span></span>
           <svg class="nav-chevron" width="11" height="11" viewBox="0 0 12 12" fill="none">
             <path d="M2 4.5l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
         <div class="nav-dropdown" id="products-dropdown">
-          <a href="index.html" class="nav-dropdown-item">
-            <img src="assets/Icon-iOS-Default-1024x1024@1x.png" alt="ShallowApps" />
+          <a href="/" class="nav-dropdown-item">
+            <img src="assets/Icon-iOS-Default-1024x1024@1x-web.webp" alt="ShallowApps" />
             <div class="nav-dropdown-item-text">
               <strong>ShallowApps</strong>
               <span>The studio</span>
@@ -840,14 +843,14 @@
           </a>
           <div class="nav-dropdown-children">
             <a href="https://shallowtv.com" class="nav-dropdown-item">
-              <img src="images/shallowtv-icon.png" alt="ShallowTV" />
+              <img src="images/shallowtv-icon-web.webp" alt="ShallowTV" />
               <div class="nav-dropdown-item-text">
                 <strong>ShallowTV</strong>
                 <span>Native IPTV player</span>
               </div>
             </a>
-            <a href="streamline.html" class="nav-dropdown-item active">
-              <img src="images/streamline-icon.png" alt="Streamline" />
+            <a href="/streamline" class="nav-dropdown-item active">
+              <img src="images/streamline-icon-web.webp" alt="Streamline" />
               <div class="nav-dropdown-item-text">
                 <strong>Streamline</strong>
                 <span>M3U playlist editor</span>
@@ -920,16 +923,14 @@
     <div class="hero-glow"></div>
     <div class="hero-glow-secondary"></div>
     <div class="hero-inner">
-      <img src="images/streamline-icon.png" alt="Streamline icon" class="fade-up" style="width:128px;height:128px;border-radius:28px;display:block;margin:0 auto 1.5rem;box-shadow:0 8px 40px rgba(107,191,237,0.25);" />
+      <img src="images/streamline-icon-web.webp" alt="Streamline icon" class="fade-up" style="width:128px;height:128px;border-radius:28px;display:block;margin:0 auto 1.5rem;box-shadow:0 8px 40px rgba(107,191,237,0.25);" />
       <div class="hero-badge fade-up" data-i18n-html="hero.badge">
         New &nbsp;·&nbsp; Smart refresh with conflict detection →
       </div>
       <h1 class="hero-headline fade-up fade-up-delay-1" data-i18n-html="hero.headline">
         Your playlists,<br><em>perfectly organized.</em>
       </h1>
-      <p class="hero-sub fade-up fade-up-delay-2" data-i18n="hero.sub">
-        Import, manage, and serve M3U playlists with a native Mac app built for power users. iPhone coming soon.
-      </p>
+      <p class="hero-sub fade-up fade-up-delay-2" data-i18n="hero.sub">Import, manage, and serve M3U playlists with a native Mac app built for power users.</p>
       <div class="hero-buttons fade-up fade-up-delay-3">
         <a href="https://apps.apple.com/us/app/streamline-iptv-m3u-editor/id6760606054?mt=12" class="btn-lime" target="_blank" rel="noopener">
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10.67 11.56c-.44.66-1.07 1.44-1.79 1.44-.73 0-.97-.44-1.83-.44-.86 0-1.12.44-1.83.44-.72 0-1.35-.78-1.79-1.44C2.5 9.78 2.26 6.78 4.17 5.89c.71-.33 1.26-.22 1.79-.22.54 0 1.07.23 1.79.23.73 0 1.08-.23 1.79-.23.53 0 1.08-.11 1.79.22 1.91.89 1.67 3.89.34 5.67zM8.89 5.11c-.5.48-1.36.44-1.36.44s.01-.83.51-1.31c.5-.48 1.36-.44 1.36-.44s-.01.83-.51 1.31z" fill="currentColor"/></svg>
@@ -949,7 +950,7 @@
       <div class="section-header text-center fade-up">
         <p class="section-label light" data-i18n="screenshots.label">In Action</p>
         <h2 class="section-title dark" data-i18n-html="screenshots.title">See what Streamline<br><em>can do</em></h2>
-        <p class="section-sub dark" data-i18n="screenshots.sub">A native Mac and iPhone app built for power users who take their playlists seriously.</p>
+        <p class="section-sub dark" data-i18n="screenshots.sub">A native Mac app built for power users who take their playlists seriously.</p>
       </div>
       <div class="ss-tabs fade-up">
         <button class="ss-tab active" data-ss="0"><span class="ss-num">1</span><span data-i18n="screenshots.1.tab">Browse Streams</span></button>
@@ -961,42 +962,42 @@
       </div>
       <div class="ss-viewer fade-up">
         <div class="ss-panel active">
-          <div class="ss-img-wrap"><img src="images/streamline/screenshots/1.png" alt="Browse streams" loading="lazy" /></div>
+          <div class="ss-img-wrap"><img src="images/streamline/screenshots/1-web.webp" alt="Browse streams" loading="lazy" /></div>
           <div class="ss-caption">
             <h3 data-i18n="screenshots.1.title">Browse &amp; Manage Streams</h3>
             <p data-i18n="screenshots.1.desc">View all your streams in a rich, sortable table. Search by name, group, or TVG ID, and inspect full metadata in the side panel.</p>
           </div>
         </div>
         <div class="ss-panel">
-          <div class="ss-img-wrap"><img src="images/streamline/screenshots/2.png" alt="Browse by group" loading="lazy" /></div>
+          <div class="ss-img-wrap"><img src="images/streamline/screenshots/2-web.webp" alt="Browse by group" loading="lazy" /></div>
           <div class="ss-caption">
             <h3 data-i18n="screenshots.2.title">Organized by Group</h3>
             <p data-i18n="screenshots.2.desc">Browse streams by group with a collapsible sidebar. See stream counts per category and drill down to exactly what you want.</p>
           </div>
         </div>
         <div class="ss-panel">
-          <div class="ss-img-wrap"><img src="images/streamline/screenshots/3.png" alt="Bulk edit streams" loading="lazy" /></div>
+          <div class="ss-img-wrap"><img src="images/streamline/screenshots/3-web.webp" alt="Bulk edit streams" loading="lazy" /></div>
           <div class="ss-caption">
             <h3 data-i18n="screenshots.3.title">Edit at Scale</h3>
             <p data-i18n="screenshots.3.desc">Select multiple streams at once and act on them in bulk. Change type or group, move, copy, export, or delete — all in a single action.</p>
           </div>
         </div>
         <div class="ss-panel">
-          <div class="ss-img-wrap"><img src="images/streamline/screenshots/4.png" alt="Built-in local server" loading="lazy" /></div>
+          <div class="ss-img-wrap"><img src="images/streamline/screenshots/4-web.webp" alt="Built-in local server" loading="lazy" /></div>
           <div class="ss-caption">
             <h3 data-i18n="screenshots.4.title">Built-in Local Server</h3>
             <p data-i18n="screenshots.4.desc">Run a built-in HTTP server in Simple HTTP or Xtream Codes mode. Connect any IPTV player on your network instantly.</p>
           </div>
         </div>
         <div class="ss-panel">
-          <div class="ss-img-wrap"><img src="images/streamline/screenshots/5.png" alt="Export your playlist" loading="lazy" /></div>
+          <div class="ss-img-wrap"><img src="images/streamline/screenshots/5-web.webp" alt="Export your playlist" loading="lazy" /></div>
           <div class="ss-caption">
             <h3 data-i18n="screenshots.5.title">Export to Any Format</h3>
             <p data-i18n="screenshots.5.desc">Save your playlist as M3U, M3U8, JSON, or XSPF. Full metadata preserved, ready to share with any player or platform.</p>
           </div>
         </div>
         <div class="ss-panel">
-          <div class="ss-img-wrap"><img src="images/streamline/screenshots/6.png" alt="Smart refresh conflict resolution" loading="lazy" /></div>
+          <div class="ss-img-wrap"><img src="images/streamline/screenshots/6-web.webp" alt="Smart refresh conflict resolution" loading="lazy" /></div>
           <div class="ss-caption">
             <h3 data-i18n="screenshots.6.title">Smart Refresh &amp; Conflict Resolution</h3>
             <p data-i18n="screenshots.6.desc">When refreshing, Streamline detects conflicts between your local edits and server changes. Review each one — merge, skip, replace, or restore.</p>
@@ -1012,7 +1013,7 @@
       <div class="section-header text-center fade-up">
         <p class="section-label" data-i18n="features.label">Features</p>
         <h2 class="section-title" data-i18n-html="features.title">Everything you need<br>to manage IPTV</h2>
-        <p class="section-sub" data-i18n="features.sub">A complete toolkit for importing, organizing, serving, and exporting your M3U playlists — on Mac and iPhone.</p>
+        <p class="section-sub" data-i18n="features.sub">A complete toolkit for importing, organizing, serving, and exporting your M3U playlists — on Mac.</p>
       </div>
       <div class="features-grid">
         <div class="feature-card fade-up fade-up-delay-1">
@@ -1111,7 +1112,7 @@
         <a href="https://apps.apple.com/us/app/streamline-iptv-m3u-editor/id6760606054?mt=12" class="btn-lime" style="display:inline-flex;" target="_blank" rel="noopener" data-i18n="pro.button">
           Get Streamline Pro →
         </a>
-        <p class="pro-price-note" data-i18n="pro.priceNote">One-time purchase · No subscription · Works on Mac &amp; iPhone</p>
+        <p class="pro-price-note" data-i18n="pro.priceNote">One-time purchase · No subscription · Works on Mac</p>
       </div>
     </div>
   </section>
@@ -1242,6 +1243,7 @@
 
   <!-- FOOTER -->
   <footer>
+    <a lang="en" href="/edit-m3u-on-mac.html" style="color:#a6d6ff;margin:0 1rem">How to edit M3U playlists on Mac</a>
     <span class="footer-copy">© 2026 ShallowApps</span>
   </footer>
 
@@ -1265,7 +1267,8 @@
         var i18n=window.I18N||{};
         var urlParam=new URLSearchParams(window.location.search).get('lang');
         if(urlParam&&i18n[urlParam]) return urlParam;
-        var saved=localStorage.getItem('streamline-lang');
+        var saved;
+        try { saved=localStorage.getItem('streamline-lang'); } catch {}
         if(saved&&i18n[saved]) return saved;
         var nav=navigator.language||'en';
         if(i18n[nav]) return nav;
@@ -1281,7 +1284,7 @@
         toggle.addEventListener('click',function(e){ e.stopPropagation(); dropdown.hidden=!dropdown.hidden; });
         document.addEventListener('click',function(){ dropdown.hidden=true; });
         document.querySelectorAll('[data-lang]').forEach(function(btn){
-          btn.addEventListener('click',function(e){ e.stopPropagation(); var lang=btn.getAttribute('data-lang'); localStorage.setItem('streamline-lang',lang); applyTranslations(lang); dropdown.hidden=true; });
+          btn.addEventListener('click',function(e){ e.stopPropagation(); var lang=btn.getAttribute('data-lang'); try { localStorage.setItem('streamline-lang',lang); } catch {} applyTranslations(lang); dropdown.hidden=true; });
         });
       }
       applyTranslations(detectLang());
